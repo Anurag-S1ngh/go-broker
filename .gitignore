@@ -1,0 +1,39 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Go build output
+bin/
+build/
+dist/
+out/
+
+# Go coverage and profiling files
+*.out
+*.prof
+
+# Dependency directories
+vendor/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.iml
+
+# Environment and configuration
+.env
+.env.*
